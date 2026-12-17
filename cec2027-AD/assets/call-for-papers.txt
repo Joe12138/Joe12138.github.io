@@ -1,0 +1,86 @@
+CALL FOR PAPERS
+IEEE CEC 2027 Special Session
+Evolutionary Optimisation and Learning for Autonomous Driving
+
+25–28 July 2027 | Edinburgh, Scotland, UK
+Venue: Edinburgh International Conference Centre
+The Exchange, 150 Morrison Street
+Session website: https://joe12138.github.io/cec2027-AD/
+Conference website: https://ieeecec.org/2027
+
+We invite original research contributions to this special session at the 2027 IEEE Congress on Evolutionary Computation (IEEE CEC 2027).
+
+AIM AND SCOPE
+
+This special session at IEEE CEC 2027 welcomes research on evolutionary optimisation and learning across autonomous driving, from individual modules to end-to-end systems.
+
+Evolutionary optimisation can improve model design, decision-making, and control, and explore trade-offs in safety, efficiency, comfort, and energy use.
+
+Learning methods can support perception, prediction, planning, control, simulation, and evaluation. Contributions may address individual modules or how they work together in a full driving system.
+
+TOPICS OF INTEREST (INCLUDING, BUT NOT LIMITED TO)
+
+- Evolutionary multiobjective optimisation of safety, efficiency, comfort, and energy use
+- Constraint handling and risk-aware evolutionary optimisation for driving systems
+- Evolutionary learning for vehicle trajectory prediction and road-user behaviour modelling
+- Neuroevolution and genetic programming for predictive models and driving policies
+- Evolutionary reinforcement learning and population-based policy optimisation
+- Evolutionary decision-making, trajectory planning, and motion control
+- Coevolution of driving agents, traffic behaviours, and test environments
+- Quality-diversity search for driving behaviours, policies, and traffic scenarios
+- Evolutionary generation of challenging scenarios and rare driving events
+- Search-based testing, adversarial scenario discovery, and falsification
+- Learning-assisted evolutionary search, surrogate models, and multifidelity optimisation
+- Transfer, adaptation, and dynamic optimisation in evolutionary driving methods
+- Evolutionary optimisation of simulation parameters and domain randomisation
+- Evolutionary neural architecture search and model selection for driving applications
+- Evolutionary learning for cooperative driving and multi-agent coordination
+- Reproducible benchmarks and evaluation of evolutionary optimisation and learning
+
+- Foundation models and multimodal learning for autonomous driving
+
+IMPORTANT DATES
+
+Full paper submission: 28 February 2027 (no extension)
+Paper acceptance notification: 7 April 2027
+Final paper submission and early registration: 1 May 2027
+Conference: 25–28 July 2027
+
+HOW TO SUBMIT
+
+Submit your full paper through the IEEE CEC 2027 EDAS submission system:
+https://edas.info/N35695
+
+In the list of research topics, select the special session title exactly as:
+Evolutionary Optimisation and Learning for Autonomous Driving
+
+Initial full papers must be anonymised for double-anonymous review and must not exceed 8 pages, including references. Please follow the official submission instructions:
+https://ieeecec.org/2027/initial-paper-submission-instructions
+
+ORGANISERS
+
+Wenxing Lan
+Department of Computer Science and Engineering, Southern University of Science and Technology
+Shenzhen, China
+12331255@mail.sustech.edu.cn
+Personal profile: https://joe12138.github.io/en/
+
+Bo Yuan
+Department of Computer Science and Engineering, Southern University of Science and Technology
+Shenzhen, China
+yuanb@sustech.edu.cn
+Personal profile: https://faculty.sustech.edu.cn/?cat=29&tagid=yuanb&orderby=date&iscss=1&snapid=1&go=2&lang=en
+
+Jialin Liu
+Division of Industrial Data Science, School of Data Science, Lingnan University
+Hong Kong SAR, China
+jialin.liu@ln.edu.hk
+Personal profile: https://www.liujialin.tech/
+
+PRIMARY CONTACT
+Wenxing Lan | 12331255@mail.sustech.edu.cn
+Personal profile: https://joe12138.github.io/en/
+
+Please share this call with colleagues and research communities working on evolutionary computation and autonomous driving.
+
+Dates and submission requirements were checked against the conference website on 17 December 2026. Please consult the conference website for subsequent updates.
