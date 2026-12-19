@@ -21,7 +21,6 @@ I am a PhD student in the Department of Computer Science and Engineering at Sout
 ## Research and Work Experience
 {: #experience}
 
-- **Lingnan University** · Visiting Student, Sep 2026–present. I am working on a project led by Prof. Xin Yao.
 - **Streamax Technology Co., Ltd.** · Algorithm Engineering Intern, Jan–Mar 2026.
 - **Lingnan University** · Visiting Student, Jul–Nov 2025. I worked with Prof. Jialin Liu.
 
