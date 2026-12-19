@@ -9,7 +9,7 @@ author_profile: true
 # About
 {: #about-me}
 
-I am a PhD student in the Department of Computer Science and Engineering at Southern University of Science and Technology (SUSTech) and a visiting student at Lingnan University in Hong Kong. My research in evolutionary computation, intelligent transportation, and autonomous driving focuses on vehicle routing, driving scenario generation, and vehicle trajectory prediction.
+I am a PhD student in the Department of Computer Science and Engineering at Southern University of Science and Technology (SUSTech) and a visiting student at Lingnan University in Hong Kong. I expect to complete my PhD in June 2027. My research in evolutionary computation, intelligent transportation, and autonomous driving focuses on vehicle routing, driving scenario generation, and vehicle trajectory prediction.
 
 ## Education
 {: #educations}
